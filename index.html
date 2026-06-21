@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="AI副业工具箱，为普通人精选好用的AI写作、绘图、视频、建站与副业赚钱工具。" />
+    <meta name="theme-color" content="#f7f8fc" />
+    <title>AI副业工具箱｜普通人的AI副业起点</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><rect width=%2264%22 height=%2264%22 rx=%2216%22 fill=%22%235b5ce2%22/><path d=%22M18 40 29 17h7l11 23h-8l-2-5H27l-2 5Zm11-11h6l-3-8Z%22 fill=%22white%22/></svg>" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;600;700&family=Noto+Sans+SC:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="#top" aria-label="返回首页">
+          <span class="brand-mark">AI</span>
+          <span>AI副业工具箱</span>
+        </a>
+        <nav class="desktop-nav" aria-label="主导航">
+          <a href="#tools">工具导航</a>
+          <a href="#start">新手路线</a>
+          <a href="#about">关于本站</a>
+        </nav>
+        <a class="nav-cta" href="#tools">开始探索 <span>→</span></a>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-glow hero-glow-one"></div>
+        <div class="hero-glow hero-glow-two"></div>
+        <div class="container hero-content">
+          <div class="eyebrow"><span class="pulse"></span> 专为 AI 新手打造</div>
+          <h1>让 AI 成为你的<br /><span>第二份生产力</span></h1>
+          <p class="hero-copy">不会写代码，也能用 AI 开启副业。我们为你筛选真正好用的工具，帮你少走弯路，从第一个作品开始。</p>
+          <div class="search-shell" role="search">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m21 21-4.35-4.35m2.35-5.15A7.5 7.5 0 1 1 4 11.5a7.5 7.5 0 0 1 15 0Z" /></svg>
+            <input id="searchInput" type="search" placeholder="搜索工具、用途或适合人群..." autocomplete="off" aria-label="搜索AI工具" />
+            <kbd>⌘ K</kbd>
+          </div>
+          <div class="quick-search" aria-label="热门搜索">
+            <span>热门：</span>
+            <button type="button" data-query="写文章">写文章</button>
+            <button type="button" data-query="生成图片">生成图片</button>
+            <button type="button" data-query="做视频">做视频</button>
+            <button type="button" data-query="零基础">零基础</button>
+          </div>
+          <div class="hero-stats" aria-label="网站数据">
+            <div><strong>30</strong><span>精选工具</span></div>
+            <i></i>
+            <div><strong>5</strong><span>实用分类</span></div>
+            <i></i>
+            <div><strong>0</strong><span>学习门槛</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="tool-section" id="tools">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <span class="section-kicker">TOOL DIRECTORY</span>
+              <h2>找到适合你的 AI 工具</h2>
+              <p>按你的目标开始，不必一次学会所有工具。</p>
+            </div>
+            <div class="result-count"><span id="visibleCount">30</span> 个工具</div>
+          </div>
+          <div class="category-tabs" id="categoryTabs" role="tablist" aria-label="工具分类"></div>
+          <div class="tools-grid" id="toolsGrid" aria-live="polite"></div>
+          <div class="empty-state" id="emptyState" hidden>
+            <div>⌕</div>
+            <h3>没有找到相关工具</h3>
+            <p>换个关键词试试，比如“写作”或“视频”。</p>
+            <button type="button" id="clearSearch">清空搜索</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="start-section" id="start">
+        <div class="container start-layout">
+          <div class="start-copy">
+            <span class="section-kicker">START SMALL, GROW FAST</span>
+            <h2>不知道从哪里开始？<br />三步做出第一个作品</h2>
+            <p>先完成，再完美。选一个简单方向，用一个下午做出能被看见的成果。</p>
+            <a href="#tools">挑选我的第一个工具 <span>→</span></a>
+          </div>
+          <div class="steps">
+            <article>
+              <span>01</span>
+              <div><h3>选一个小目标</h3><p>比如写一篇种草文案、做一张海报，或者搭一个个人主页。</p></div>
+            </article>
+            <article>
+              <span>02</span>
+              <div><h3>用 AI 完成初稿</h3><p>不追求一次完美，先让工具帮你跨过“不会做”的第一步。</p></div>
+            </article>
+            <article>
+              <span>03</span>
+              <div><h3>发布并收集反馈</h3><p>发到内容平台或接单平台，从真实反馈中快速进步。</p></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="newsletter" id="about">
+        <div class="container newsletter-card">
+          <div>
+            <span class="mini-label">AI × SIDE HUSTLE</span>
+            <h2>工具只是起点，行动才是答案。</h2>
+            <p>收藏这个网站，下次想做点什么的时候，就从这里出发。</p>
+          </div>
+          <a href="#top">回到顶部 <span>↑</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-inner">
+        <div class="brand footer-brand"><span class="brand-mark">AI</span><span>AI副业工具箱</span></div>
+        <p>为每一个想用 AI 创造价值的普通人。</p>
+        <p>© <span id="year"></span> AI副业工具箱</p>
+      </div>
+    </footer>
+
+    <script src="/src/main.js"></script>
+  </body>
+</html>
